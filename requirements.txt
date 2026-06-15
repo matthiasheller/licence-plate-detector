@@ -1,0 +1,10 @@
+lightly-studio>=1.0.0
+lightly-train
+torch
+torchvision
+opencv-python
+matplotlib
+Pillow
+numpy
+pycocotools
+kaggle

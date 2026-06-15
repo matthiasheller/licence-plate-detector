@@ -1,0 +1,29 @@
+# Data and model outputs (too large for git)
+lp_detector/
+data/
+training_output/
+*.pt
+*.ckpt
+*.onnx
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Kaggle credentials
+.kaggle/
+
+# OS
+.DS_Store
+Thumbs.db
